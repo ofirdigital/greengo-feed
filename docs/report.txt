@@ -1,13 +1,13 @@
-built: 2026-12-09T16:48:15.672728+00:00
-source items: 263
-rows written: 263
-brand_Green Go Energy: 221
+built: 2026-12-10T18:16:15.948428+00:00
+source items: 323
+rows written: 323
+brand_Green Go Energy: 281
 brand_Molicel: 12
 brand_Panasonic: 12
 brand_Samsung SDI: 18
-description_fallback: 136
-image_url_encoded: 119
-out_of_stock: 45
-price_thousands_separator_fixed: 62
-variant_rows: 132
-with_real_sale_price: 79
+description_fallback: 167
+image_url_encoded: 115
+out_of_stock: 44
+price_thousands_separator_fixed: 122
+variant_rows: 196
+with_real_sale_price: 78
