@@ -1,4 +1,4 @@
-built: 2026-12-29T21:50:34.665463+00:00
+built: 2026-12-30T10:48:01.526248+00:00
 source items: 323
 rows written: 323
 brand_Green Go Energy: 281
